@@ -70,9 +70,9 @@ with st.sidebar:
     building_fee = st.number_input("Building maintenance fee (€/month)", value=20, step=5, min_value=0,
         help="Money paid to the building's owners' association for shared costs such as cleaning, lift, repairs. Example value.")
     property_tax = st.number_input("Property tax (€/year)", value=60, step=10, min_value=0,
-        help="Yearly tax on owning the property, set by the municipality. Example value, still to be verified.")
+        help="Yearly tax on owning the property, set by the municipality. Example value. Sofia rate not confirmed from an official source (blogs say 1.75 to 1.875 per mille).")
     waste_fee = st.number_input("Waste collection fee (€/year)", value=120, step=10, min_value=0,
-        help="Yearly municipal fee for garbage collection. Example value, still to be verified.")
+        help="Yearly municipal fee for garbage collection. Example value. Sofia kept its old method in 2026 according to press reports, but no ordinance was found.")
     insurance = st.number_input("Home insurance (€/year)", value=80, step=10, min_value=0,
         help="Yearly insurance of the property against damage. Example value.")
 
