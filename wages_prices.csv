@@ -41,5 +41,5 @@ year,indicator,value,unit,source,updated,note
 2021,Net annual earnings,7456.56,EUR per year,Eurostat earn_nt_net single no children 100 percent of average earnings,2026-10-01,
 2022,Net annual earnings,8569.06,EUR per year,Eurostat earn_nt_net single no children 100 percent of average earnings,2026-10-01,
 2023,Net annual earnings,9890.24,EUR per year,Eurostat earn_nt_net single no children 100 percent of average earnings,2026-10-01,
-2024,Net annual earnings,,EUR per year,Eurostat earn_nt_net single no children 100 percent of average earnings,2026-10-01,value looked wrong in the retrieved copy so left empty - to check
-2025,Net annual earnings,,EUR per year,Eurostat earn_nt_net single no children 100 percent of average earnings,2026-10-01,value looks too high versus NSI wage growth - to check
+2024,Net annual earnings,12759.75,EUR per year,Eurostat earn_nt_net single no children 100 percent of average earnings,2026-11-10,break in series from 2024 - not comparable with 2023 (Eurostat flag b)
+2025,Net annual earnings,14449.94,EUR per year,Eurostat earn_nt_net single no children 100 percent of average earnings,2026-11-10,same new series as 2024 - up 13 percent on 2024 (my calculation)

@@ -31,16 +31,18 @@ Each row of the file has its own source and update date.
 - HICP inflation, all items (prc_hicp_aind, CP00), 2015-2025, updated 2026-02-06.
 - HICP inflation, housing and utilities (same dataset, CP04), 2015-2025.
 - House price index (prc_hpi_a, 2015 = 100), 2015-2025, updated 2026-10-01.
-- Net annual earnings, single person, 100 percent of average wage (earn_nt_net, EUR), 2015-2023.
+- Net annual earnings, single person, 100 percent of average wage (earn_nt_net, EUR), 2015-2025, updated 2026-11-10.
 
 Status: values were read through Eurostat's API from a summarised copy,
 not from the raw files. Re-check them in the Eurostat Data Browser
 before showing the project to others.
 
-Left empty on purpose (to check):
-- Net annual earnings 2024: the retrieved figure was about ten times smaller than its neighbours.
-- Net annual earnings 2025: the retrieved figure (+46 percent versus 2023) does not match
-  NSI, which reports gross wage growth of 12 percent in 2025.
 
 The wage index on the chart is calculated in the app:
 net earnings divided by net earnings in 2015, times 100.
+
+Net annual earnings: Eurostat marks the 2024 value with flag b (break in time series),
+so 2015-2023 and 2024-2025 are not directly comparable. The chart compares earnings and
+home prices only up to 2023. An earlier read of the 2024 value (1063.31) was a mistake in
+a summarised copy; the full series shows 12759.75 for 2024 and 14449.94 for 2025.
+The 2024 to 2025 growth (about 13 percent, my calculation) is consistent with NSI wages.
