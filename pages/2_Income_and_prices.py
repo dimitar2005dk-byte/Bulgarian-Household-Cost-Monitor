@@ -71,5 +71,35 @@ st.caption(
     "The dashed line marks the break in the series (Eurostat flag b)."
 )
 
+st.subheader("Do housing costs rise faster than prices in general?")
+
+general = table["HICP all items"]
+housing = table["HICP housing and utilities"]
+
+fig3 = go.Figure()
+fig3.add_trace(go.Bar(
+    x=general.index, y=general, name="All prices",
+    customdata=housing,
+    hovertemplate=(
+        "In %{x}, prices overall rose %{y:.1f}% on average. "
+        "Housing, water, electricity and gas rose %{customdata:.1f}%.<extra></extra>"
+    ),
+))
+fig3.add_trace(go.Bar(
+    x=housing.index, y=housing, name="Housing, water, electricity, gas",
+    customdata=general,
+    hovertemplate=(
+        "In %{x}, housing, water, electricity and gas rose %{y:.1f}% on average. "
+        "Prices overall rose %{customdata:.1f}%.<extra></extra>"
+    ),
+))
+fig3.update_layout(barmode="group", yaxis_title="Annual change (%)", xaxis_title="Year")
+
+st.plotly_chart(fig3)
+st.caption(
+    "Source: Eurostat HICP, annual average rate of change. The housing group covers "
+    "rent, utilities and fuels. It does not include the price of buying a home."
+)
+
 with st.expander("Show the data"):
     st.dataframe(data)
