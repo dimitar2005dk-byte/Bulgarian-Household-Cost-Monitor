@@ -46,3 +46,19 @@ so 2015-2023 and 2024-2025 are not directly comparable. The chart compares earni
 home prices only up to 2023. An earlier read of the 2024 value (1063.31) was a mistake in
 a summarised copy; the full series shows 12759.75 for 2024 and 14449.94 for 2025.
 The 2024 to 2025 growth (about 13 percent, my calculation) is consistent with NSI wages.
+
+## Page 3: family basket (data/basket_data.csv, data/basket_weights.csv)
+
+- HICP annual average index, Bulgaria, 2015 = 100 (prc_hicp_aind, updated 2026-02-06): the 12 main groups CP01-CP12, all items CP00, and the sub-series CP041 (actual rentals), CP0451 (electricity), CP0722 (fuels), CP096 (package holidays), CP111 (catering services). 198 rows. Downloaded by data/fetch_basket.py directly from the Eurostat API, not from a summarised copy.
+- HICP item weights, per mille (prc_hicp_inw), 2015-2025, downloaded by data/fetch_weights.py (132 rows; the weights add up to about 1000 each year). Downloaded but not used by the page yet.
+- Eurostat marks both datasets as discontinued (replaced by prc_hicp_ainr and prc_hicp_iw, ECOICOP version 2). Data for 2026 onward will need the new datasets.
+
+Status:
+- Checked in the Eurostat Data Browser: the all-items series for Bulgaria, 2020-2025, and the dataset update date.
+- Not yet checked in the Data Browser: all other series.
+- Health (CP06) falls in 2025: 124.89 to 118.60 in prc_hicp_aind, and 104.45 to 100.00 (2025 = 100) in prc_hicp_ainr. The reason is not known.
+
+Approximations in the page (also written in the app):
+- Electricity, heating and water uses CP04, which also includes rent.
+- Other uses CP12 (miscellaneous goods and services).
+- The family's spending shares are fixed for all years.
