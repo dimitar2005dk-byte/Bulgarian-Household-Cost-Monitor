@@ -2,7 +2,7 @@
 
 A Streamlit app that shows what a home really costs a Bulgarian household: not only the price, but taxes, fees, the loan and the running costs, as a share of net income.
 
-Work in progress. Page 1 is working.
+Work in progress. Page 1 and Page 3 are working.
 
 ## Page 1: How much will I pay for a home?
 
@@ -27,7 +27,7 @@ All numbers come from data and formulas, not from AI. Every rate has a status (c
 
 - Wages and income (National Statistical Institute data)
 - Inflation and house price trends
-- A personal price index for a family, compared with official inflation
+- A personal price index for a family, compared with official inflation (Page 3, working; data status in SOURCES.md)
 
 ## Tools
 
