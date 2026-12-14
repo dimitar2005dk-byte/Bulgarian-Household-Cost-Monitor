@@ -75,3 +75,14 @@ Approximations in the page (also written in the app):
 - Rent, restaurants, holidays and education are 0, because NSI does not report them separately.
 - Limits: households of 3 or more members include children, and their number is not known here. Samples for 5 members are small, so values are not smooth between sizes. Savings and debt are not part of NSI's total expenditure.
 - Earlier version: data/nsi_average_2025.csv (average per person, 2025) stays in the repository for reference and is not used by the page. Confirmed there: the total of 12,661 leva per person equals 6,473 euro in NSI's own euro row.
+
+## Page 3: average values button, by children (data/nsi_by_children_2024.csv)
+
+- Source: NSI, "Household budgets" 2024 (Btdom2024.pdf), Table 7, Section V (by number of children under 18), p. 88. https://old.nsi.bg/sites/default/files/files/publications/Btdom2024.pdf
+- Year: 2024 (not 2025). Unit: BGN per household per year. The page converts to euro by formula: BGN / 1.95583 / 12.
+- Columns: no children, 1 child, 2 children, 3 or more children. Taxes and social contributions are the sum of two NSI groups.
+- Checked (2026-12-14): the table was read twice from the text of the original PDF and the numbers were identical to each other and to the file. It was not viewed on the PDF page itself. Internal checks: the sum of the 10 consumer groups equals the consumer total within 1 BGN; consumer total plus taxes, social contributions, transfers and other equals the total within 2 BGN.
+- Unverified matches to the page's fields: electricity, heating and water (may include rent), leisure and culture (includes education), other.
+- Rent, restaurants and cafes, holidays and education are set to 0 (NSI does not report them separately).
+- Limits: the table does not say how many adults live in the household, so it cannot be combined with the table by household size. Values are group averages, not a rule for every family.
+- Unexplained (unverified): electricity, heating and water is lower for 3 or more children (2756 BGN) than for 2 children (3149 BGN). The reason is not known. NSI does not explain it in the table.

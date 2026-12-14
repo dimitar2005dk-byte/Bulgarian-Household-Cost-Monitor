@@ -1,0 +1,18 @@
+field,nsi_group,kids_0,kids_1,kids_2,kids_3plus,status,source
+Food and drinks,Food and non-alcoholic beverages,6076,9319,9858,10367,direct match,NSI Household budgets 2024 Table 7 (children)
+Alcohol and tobacco,Alcohol and tobacco,799,1379,1362,1645,direct match,NSI Household budgets 2024 Table 7 (children)
+Clothing and shoes,Clothing and footwear,635,1641,2307,3007,direct match,NSI Household budgets 2024 Table 7 (children)
+Electricity heating and water,Housing water electricity fuels,2372,3199,3149,2756,unverified mapping (may include rent),NSI Household budgets 2024 Table 7 (children)
+Home goods and furniture,Furnishing and maintenance of the house,1003,1712,1845,1554,direct match,NSI Household budgets 2024 Table 7 (children)
+Health,Health,1417,1383,1607,1378,direct match,NSI Household budgets 2024 Table 7 (children)
+Transport,Transport,1341,2938,3675,2876,direct match,NSI Household budgets 2024 Table 7 (children)
+Phone and internet,Communication,823,1549,1631,1566,direct match,NSI Household budgets 2024 Table 7 (children)
+Leisure and culture,Recreation culture and education,1116,3211,4246,3054,unverified mapping (includes education),NSI Household budgets 2024 Table 7 (children)
+Other,Miscellaneous goods and services,945,1907,2340,2771,unverified mapping,NSI Household budgets 2024 Table 7 (children)
+Rent,none,0,0,0,0,not separated by NSI,
+Restaurants and cafes,none,0,0,0,0,not separated by NSI,
+Holidays,none,0,0,0,0,not separated by NSI,
+Education,none,0,0,0,0,included in Leisure and culture,
+Loan payment,Debt paid out and loan granted,285,1073,2476,1023,official reference,NSI Household budgets 2024 Table 7 (children)
+Savings,Saving deposits,1891,1900,1927,3442,official reference,NSI Household budgets 2024 Table 7 (children)
+Taxes and social contributions,Taxes plus social insurance contributions,2509,6623,7106,6865,direct match (sum of two groups),NSI Household budgets 2024 Table 7 (children)
