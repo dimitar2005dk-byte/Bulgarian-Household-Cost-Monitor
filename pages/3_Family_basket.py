@@ -5,8 +5,10 @@ st.set_page_config(page_title="Family price index", layout="wide")
 st.title("Is my family's inflation different from the official one?")
 st.caption("Enter your family's monthly spending in euro. Leave a field at 0 if it does not apply.")
 
-people = st.sidebar.slider("Number of people in the family", 1, 5, 2)
-st.sidebar.write("Family of", people)
+people = 2
+if st.session_state.get("fill_mode") != "By number of children under 18":
+    people = st.sidebar.slider("Number of people in the family", 1, 5, 2)
+    st.sidebar.write("Family of", people)
 
 # Each field is matched with a Eurostat HICP series
 PRICE_ITEMS = {
@@ -74,9 +76,9 @@ def fill_average():
 
 st.sidebar.button("Fill with average values", on_click=fill_average)
 if fill_mode == "By number of people":
-    st.sidebar.caption("Average household budget for this family size, from NSI (2024). Several matches are unverified, see SOURCES.md. Households of 3 or more include children.")
+    st.sidebar.caption("Average household budget for this family size, from NSI (2024). Several matches are unverified, see SOURCES.md. Households of 3 or more include children. For a single parent or a household with extra adults, such as a grandparent, adjust the values by hand.")
 else:
-    st.sidebar.caption("Average household budget by number of children under 18, from NSI (2024). The table does not say how many adults live in the household. Several matches are unverified, see SOURCES.md.")
+    st.sidebar.caption("Average household budget by number of children under 18, from NSI (2024). The table does not say how many adults live in the household. Several matches are unverified, see SOURCES.md. For a single parent or a household with extra adults, such as a grandparent, adjust the values by hand.")
 
 st.subheader("A. Spending with a price (goes into the index)")
 amounts = {}
@@ -155,6 +157,6 @@ with st.expander("How this index is calculated, and its limits"):
         "The official index changes its weights every year, so the comparison is fair but not identical in method.\n"
         "- *Electricity, heating and water* uses the wider housing group (CP04), which also includes rent. This is an approximation.\n"
         "- *Other* uses miscellaneous goods and services (CP12). This is an assumption.\n"
-        "- Data is read from the Eurostat API (2015-2025). All 18 series were checked against the Eurostat API on 2026-12-14 (every year, by control sums); the Data Browser table view was not checked.\n- The average values button has two modes. By number of people uses NSI 2024 figures for households of the chosen size. By number of children under 18 uses NSI 2024 figures for households with that many children; that table does not say how many adults live in the household, and the two tables cannot be combined (see SOURCES.md). The values are group averages, not a rule for every family. Several matches are **unverified**, and the figures are for 2024, not 2025.\n"
+        "- Data is read from the Eurostat API (2015-2025). All 18 series were checked against the Eurostat API on 2026-12-14 (every year, by control sums); the Data Browser table view was not checked.\n- The average values button has two modes. By number of people uses NSI 2024 figures for households of the chosen size. By number of children under 18 uses NSI 2024 figures for households with that many children; that table does not say how many adults live in the household, and the two tables cannot be combined (see SOURCES.md). The values are group averages, not a rule for every family. For a single parent or a household with extra adults, such as a grandparent, adjust the values by hand. Several matches are **unverified**, and the figures are for 2024, not 2025.\n"
         "- The health series falls in 2025 in Eurostat's data. The reason is not known."
     )
