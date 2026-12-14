@@ -85,3 +85,24 @@ if total_a > 0:
         "Source: Eurostat HICP, annual average index, Bulgaria. "
         "Your family's index uses your current spending shares for all years."
     )
+
+
+with st.expander("How this index is calculated, and its limits"):
+    st.write(
+        "Each field in section A is matched with an official Eurostat HICP price series. "
+        "Your family's index is a weighted average of these series, where the weights are "
+        "your own spending shares. Section B (loan, savings, taxes) is not a price, "
+        "so it is left out of the index."
+    )
+    st.dataframe(pd.DataFrame({
+        "Field": list(PRICE_ITEMS),
+        "Eurostat series": list(PRICE_ITEMS.values()),
+    }), hide_index=True)
+    st.markdown(
+        "- The shares are fixed: your **current** spending is applied to all years. "
+        "The official index changes its weights every year, so the comparison is fair but not identical in method.\n"
+        "- *Electricity, heating and water* uses the wider housing group (CP04), which also includes rent. This is an approximation.\n"
+        "- *Other* uses miscellaneous goods and services (CP12). This is an assumption.\n"
+        "- Data is read from the Eurostat API (2015-2025). Only the all-items series was checked against the Eurostat Data Browser so far; the others are **unverified**.\n"
+        "- The health series falls in 2025 in Eurostat's data. The reason is not known."
+    )
