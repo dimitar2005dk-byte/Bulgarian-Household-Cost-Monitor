@@ -63,3 +63,14 @@ Approximations in the page (also written in the app):
 - Electricity, heating and water uses CP04, which also includes rent.
 - Other uses CP12 (miscellaneous goods and services).
 - The family's spending shares are fixed for all years.
+
+## Page 3: average values button (data/nsi_average_2025.csv)
+
+- Source: National Statistical Institute (NSI), "Household income, expenditure and consumption, 2025, annual data", Table 3, average per person, in leva. Press release: https://www.nsi.bg/press-release/dohodi-razhodi-i-potreblenie-na-domakinstvata-8992
+- Conversion to euro is done by the page with a formula: leva / 1.95583 (fixed rate) / 12 months, times the number of people from the slider.
+- Confirmed: the total of 12,661 leva per person equals 6,473 euro in NSI's own euro row.
+- Unverified: the single group values were read from a summarised copy of the table and have not been re-checked against NSI's table.
+- Unverified mappings: "Electricity, heating and water" (NSI group may include rent), "Leisure and culture" (NSI includes education), "Other" (NSI miscellaneous goods and services).
+- Taxes and social contributions is the sum of two NSI groups: taxes 789 plus social contributions 1161 leva.
+- Rent, restaurants, holidays and education are 0, because NSI does not report them separately.
+- Limits: this is the average per person for all households, not a breakdown by family size. Multiplying by the number of people overstates housing and utilities for larger families.
