@@ -1,0 +1,133 @@
+year,indicator,value,unit,source,updated,note
+2015,WEIGHT_CP01,227.7,per mille,Eurostat prc_hicp_inw,2025-08-20,Food and non-alcoholic beverages
+2016,WEIGHT_CP01,209.8,per mille,Eurostat prc_hicp_inw,2025-08-20,Food and non-alcoholic beverages
+2017,WEIGHT_CP01,213.01,per mille,Eurostat prc_hicp_inw,2025-08-20,Food and non-alcoholic beverages
+2018,WEIGHT_CP01,224.64,per mille,Eurostat prc_hicp_inw,2025-08-20,Food and non-alcoholic beverages
+2019,WEIGHT_CP01,218.72,per mille,Eurostat prc_hicp_inw,2025-08-20,Food and non-alcoholic beverages
+2020,WEIGHT_CP01,227.07,per mille,Eurostat prc_hicp_inw,2025-08-20,Food and non-alcoholic beverages
+2021,WEIGHT_CP01,239.52,per mille,Eurostat prc_hicp_inw,2025-08-20,Food and non-alcoholic beverages
+2022,WEIGHT_CP01,227.3,per mille,Eurostat prc_hicp_inw,2025-08-20,Food and non-alcoholic beverages
+2023,WEIGHT_CP01,238.99,per mille,Eurostat prc_hicp_inw,2025-08-20,Food and non-alcoholic beverages
+2024,WEIGHT_CP01,233.02,per mille,Eurostat prc_hicp_inw,2025-08-20,Food and non-alcoholic beverages
+2025,WEIGHT_CP01,219.66,per mille,Eurostat prc_hicp_inw,2025-08-20,Food and non-alcoholic beverages
+2015,WEIGHT_CP02,71.8,per mille,Eurostat prc_hicp_inw,2025-08-20,Alcohol and tobacco
+2016,WEIGHT_CP02,78.92,per mille,Eurostat prc_hicp_inw,2025-08-20,Alcohol and tobacco
+2017,WEIGHT_CP02,78.83,per mille,Eurostat prc_hicp_inw,2025-08-20,Alcohol and tobacco
+2018,WEIGHT_CP02,66.91,per mille,Eurostat prc_hicp_inw,2025-08-20,Alcohol and tobacco
+2019,WEIGHT_CP02,63.67,per mille,Eurostat prc_hicp_inw,2025-08-20,Alcohol and tobacco
+2020,WEIGHT_CP02,63.14,per mille,Eurostat prc_hicp_inw,2025-08-20,Alcohol and tobacco
+2021,WEIGHT_CP02,70.81,per mille,Eurostat prc_hicp_inw,2025-08-20,Alcohol and tobacco
+2022,WEIGHT_CP02,57.88,per mille,Eurostat prc_hicp_inw,2025-08-20,Alcohol and tobacco
+2023,WEIGHT_CP02,51.17,per mille,Eurostat prc_hicp_inw,2025-08-20,Alcohol and tobacco
+2024,WEIGHT_CP02,54.94,per mille,Eurostat prc_hicp_inw,2025-08-20,Alcohol and tobacco
+2025,WEIGHT_CP02,56.92,per mille,Eurostat prc_hicp_inw,2025-08-20,Alcohol and tobacco
+2015,WEIGHT_CP03,36.15,per mille,Eurostat prc_hicp_inw,2025-08-20,Clothing and footwear
+2016,WEIGHT_CP03,37.12,per mille,Eurostat prc_hicp_inw,2025-08-20,Clothing and footwear
+2017,WEIGHT_CP03,37.27,per mille,Eurostat prc_hicp_inw,2025-08-20,Clothing and footwear
+2018,WEIGHT_CP03,36.67,per mille,Eurostat prc_hicp_inw,2025-08-20,Clothing and footwear
+2019,WEIGHT_CP03,36.74,per mille,Eurostat prc_hicp_inw,2025-08-20,Clothing and footwear
+2020,WEIGHT_CP03,36.51,per mille,Eurostat prc_hicp_inw,2025-08-20,Clothing and footwear
+2021,WEIGHT_CP03,37.55,per mille,Eurostat prc_hicp_inw,2025-08-20,Clothing and footwear
+2022,WEIGHT_CP03,38.68,per mille,Eurostat prc_hicp_inw,2025-08-20,Clothing and footwear
+2023,WEIGHT_CP03,35.64,per mille,Eurostat prc_hicp_inw,2025-08-20,Clothing and footwear
+2024,WEIGHT_CP03,40.06,per mille,Eurostat prc_hicp_inw,2025-08-20,Clothing and footwear
+2025,WEIGHT_CP03,39.75,per mille,Eurostat prc_hicp_inw,2025-08-20,Clothing and footwear
+2015,WEIGHT_CP04,95.06,per mille,Eurostat prc_hicp_inw,2025-08-20,"Housing, water, electricity, gas and other fuels"
+2016,WEIGHT_CP04,103.17,per mille,Eurostat prc_hicp_inw,2025-08-20,"Housing, water, electricity, gas and other fuels"
+2017,WEIGHT_CP04,100.56,per mille,Eurostat prc_hicp_inw,2025-08-20,"Housing, water, electricity, gas and other fuels"
+2018,WEIGHT_CP04,108.8,per mille,Eurostat prc_hicp_inw,2025-08-20,"Housing, water, electricity, gas and other fuels"
+2019,WEIGHT_CP04,109.58,per mille,Eurostat prc_hicp_inw,2025-08-20,"Housing, water, electricity, gas and other fuels"
+2020,WEIGHT_CP04,106.23,per mille,Eurostat prc_hicp_inw,2025-08-20,"Housing, water, electricity, gas and other fuels"
+2021,WEIGHT_CP04,123.16,per mille,Eurostat prc_hicp_inw,2025-08-20,"Housing, water, electricity, gas and other fuels"
+2022,WEIGHT_CP04,119.88,per mille,Eurostat prc_hicp_inw,2025-08-20,"Housing, water, electricity, gas and other fuels"
+2023,WEIGHT_CP04,115.67,per mille,Eurostat prc_hicp_inw,2025-08-20,"Housing, water, electricity, gas and other fuels"
+2024,WEIGHT_CP04,119.31,per mille,Eurostat prc_hicp_inw,2025-08-20,"Housing, water, electricity, gas and other fuels"
+2025,WEIGHT_CP04,96.55,per mille,Eurostat prc_hicp_inw,2025-08-20,"Housing, water, electricity, gas and other fuels"
+2015,WEIGHT_CP05,67.31,per mille,Eurostat prc_hicp_inw,2025-08-20,Furnishings and household equipment
+2016,WEIGHT_CP05,77.48,per mille,Eurostat prc_hicp_inw,2025-08-20,Furnishings and household equipment
+2017,WEIGHT_CP05,62.8,per mille,Eurostat prc_hicp_inw,2025-08-20,Furnishings and household equipment
+2018,WEIGHT_CP05,58.84,per mille,Eurostat prc_hicp_inw,2025-08-20,Furnishings and household equipment
+2019,WEIGHT_CP05,59.34,per mille,Eurostat prc_hicp_inw,2025-08-20,Furnishings and household equipment
+2020,WEIGHT_CP05,60.7,per mille,Eurostat prc_hicp_inw,2025-08-20,Furnishings and household equipment
+2021,WEIGHT_CP05,66.66,per mille,Eurostat prc_hicp_inw,2025-08-20,Furnishings and household equipment
+2022,WEIGHT_CP05,62.88,per mille,Eurostat prc_hicp_inw,2025-08-20,Furnishings and household equipment
+2023,WEIGHT_CP05,61.91,per mille,Eurostat prc_hicp_inw,2025-08-20,Furnishings and household equipment
+2024,WEIGHT_CP05,69.1,per mille,Eurostat prc_hicp_inw,2025-08-20,Furnishings and household equipment
+2025,WEIGHT_CP05,69.08,per mille,Eurostat prc_hicp_inw,2025-08-20,Furnishings and household equipment
+2015,WEIGHT_CP06,58.4,per mille,Eurostat prc_hicp_inw,2025-08-20,Health
+2016,WEIGHT_CP06,58.44,per mille,Eurostat prc_hicp_inw,2025-08-20,Health
+2017,WEIGHT_CP06,64.09,per mille,Eurostat prc_hicp_inw,2025-08-20,Health
+2018,WEIGHT_CP06,70.32,per mille,Eurostat prc_hicp_inw,2025-08-20,Health
+2019,WEIGHT_CP06,72.66,per mille,Eurostat prc_hicp_inw,2025-08-20,Health
+2020,WEIGHT_CP06,74.23,per mille,Eurostat prc_hicp_inw,2025-08-20,Health
+2021,WEIGHT_CP06,82.26,per mille,Eurostat prc_hicp_inw,2025-08-20,Health
+2022,WEIGHT_CP06,86.14,per mille,Eurostat prc_hicp_inw,2025-08-20,Health
+2023,WEIGHT_CP06,83.55,per mille,Eurostat prc_hicp_inw,2025-08-20,Health
+2024,WEIGHT_CP06,74.19,per mille,Eurostat prc_hicp_inw,2025-08-20,Health
+2025,WEIGHT_CP06,76.06,per mille,Eurostat prc_hicp_inw,2025-08-20,Health
+2015,WEIGHT_CP07,177.19,per mille,Eurostat prc_hicp_inw,2025-08-20,Transport
+2016,WEIGHT_CP07,159.52,per mille,Eurostat prc_hicp_inw,2025-08-20,Transport
+2017,WEIGHT_CP07,165.54,per mille,Eurostat prc_hicp_inw,2025-08-20,Transport
+2018,WEIGHT_CP07,163.37,per mille,Eurostat prc_hicp_inw,2025-08-20,Transport
+2019,WEIGHT_CP07,154.71,per mille,Eurostat prc_hicp_inw,2025-08-20,Transport
+2020,WEIGHT_CP07,148.68,per mille,Eurostat prc_hicp_inw,2025-08-20,Transport
+2021,WEIGHT_CP07,125.68,per mille,Eurostat prc_hicp_inw,2025-08-20,Transport
+2022,WEIGHT_CP07,137.52,per mille,Eurostat prc_hicp_inw,2025-08-20,Transport
+2023,WEIGHT_CP07,134.62,per mille,Eurostat prc_hicp_inw,2025-08-20,Transport
+2024,WEIGHT_CP07,139.92,per mille,Eurostat prc_hicp_inw,2025-08-20,Transport
+2025,WEIGHT_CP07,141.19,per mille,Eurostat prc_hicp_inw,2025-08-20,Transport
+2015,WEIGHT_CP08,60.4,per mille,Eurostat prc_hicp_inw,2025-08-20,Communications
+2016,WEIGHT_CP08,64.34,per mille,Eurostat prc_hicp_inw,2025-08-20,Communications
+2017,WEIGHT_CP08,58.8,per mille,Eurostat prc_hicp_inw,2025-08-20,Communications
+2018,WEIGHT_CP08,54.46,per mille,Eurostat prc_hicp_inw,2025-08-20,Communications
+2019,WEIGHT_CP08,56.33,per mille,Eurostat prc_hicp_inw,2025-08-20,Communications
+2020,WEIGHT_CP08,54.22,per mille,Eurostat prc_hicp_inw,2025-08-20,Communications
+2021,WEIGHT_CP08,61.11,per mille,Eurostat prc_hicp_inw,2025-08-20,Communications
+2022,WEIGHT_CP08,56.27,per mille,Eurostat prc_hicp_inw,2025-08-20,Communications
+2023,WEIGHT_CP08,50.2,per mille,Eurostat prc_hicp_inw,2025-08-20,Communications
+2024,WEIGHT_CP08,49.88,per mille,Eurostat prc_hicp_inw,2025-08-20,Communications
+2025,WEIGHT_CP08,53.84,per mille,Eurostat prc_hicp_inw,2025-08-20,Communications
+2015,WEIGHT_CP09,66.02,per mille,Eurostat prc_hicp_inw,2025-08-20,Recreation and culture
+2016,WEIGHT_CP09,65.64,per mille,Eurostat prc_hicp_inw,2025-08-20,Recreation and culture
+2017,WEIGHT_CP09,68.25,per mille,Eurostat prc_hicp_inw,2025-08-20,Recreation and culture
+2018,WEIGHT_CP09,67.29,per mille,Eurostat prc_hicp_inw,2025-08-20,Recreation and culture
+2019,WEIGHT_CP09,72.41,per mille,Eurostat prc_hicp_inw,2025-08-20,Recreation and culture
+2020,WEIGHT_CP09,73.73,per mille,Eurostat prc_hicp_inw,2025-08-20,Recreation and culture
+2021,WEIGHT_CP09,56.86,per mille,Eurostat prc_hicp_inw,2025-08-20,Recreation and culture
+2022,WEIGHT_CP09,78.21,per mille,Eurostat prc_hicp_inw,2025-08-20,Recreation and culture
+2023,WEIGHT_CP09,79.5,per mille,Eurostat prc_hicp_inw,2025-08-20,Recreation and culture
+2024,WEIGHT_CP09,64.54,per mille,Eurostat prc_hicp_inw,2025-08-20,Recreation and culture
+2025,WEIGHT_CP09,92.04,per mille,Eurostat prc_hicp_inw,2025-08-20,Recreation and culture
+2015,WEIGHT_CP10,10.04,per mille,Eurostat prc_hicp_inw,2025-08-20,Education
+2016,WEIGHT_CP10,9.09,per mille,Eurostat prc_hicp_inw,2025-08-20,Education
+2017,WEIGHT_CP10,10.25,per mille,Eurostat prc_hicp_inw,2025-08-20,Education
+2018,WEIGHT_CP10,12.77,per mille,Eurostat prc_hicp_inw,2025-08-20,Education
+2019,WEIGHT_CP10,13.64,per mille,Eurostat prc_hicp_inw,2025-08-20,Education
+2020,WEIGHT_CP10,15.06,per mille,Eurostat prc_hicp_inw,2025-08-20,Education
+2021,WEIGHT_CP10,16.8,per mille,Eurostat prc_hicp_inw,2025-08-20,Education
+2022,WEIGHT_CP10,15.15,per mille,Eurostat prc_hicp_inw,2025-08-20,Education
+2023,WEIGHT_CP10,17.72,per mille,Eurostat prc_hicp_inw,2025-08-20,Education
+2024,WEIGHT_CP10,16.93,per mille,Eurostat prc_hicp_inw,2025-08-20,Education
+2025,WEIGHT_CP10,13.93,per mille,Eurostat prc_hicp_inw,2025-08-20,Education
+2015,WEIGHT_CP11,79.8,per mille,Eurostat prc_hicp_inw,2025-08-20,Restaurants and hotels
+2016,WEIGHT_CP11,80.95,per mille,Eurostat prc_hicp_inw,2025-08-20,Restaurants and hotels
+2017,WEIGHT_CP11,87.05,per mille,Eurostat prc_hicp_inw,2025-08-20,Restaurants and hotels
+2018,WEIGHT_CP11,81.21,per mille,Eurostat prc_hicp_inw,2025-08-20,Restaurants and hotels
+2019,WEIGHT_CP11,84.98,per mille,Eurostat prc_hicp_inw,2025-08-20,Restaurants and hotels
+2020,WEIGHT_CP11,84.74,per mille,Eurostat prc_hicp_inw,2025-08-20,Restaurants and hotels
+2021,WEIGHT_CP11,57.15,per mille,Eurostat prc_hicp_inw,2025-08-20,Restaurants and hotels
+2022,WEIGHT_CP11,62.28,per mille,Eurostat prc_hicp_inw,2025-08-20,Restaurants and hotels
+2023,WEIGHT_CP11,71.01,per mille,Eurostat prc_hicp_inw,2025-08-20,Restaurants and hotels
+2024,WEIGHT_CP11,80.19,per mille,Eurostat prc_hicp_inw,2025-08-20,Restaurants and hotels
+2025,WEIGHT_CP11,82.0,per mille,Eurostat prc_hicp_inw,2025-08-20,Restaurants and hotels
+2015,WEIGHT_CP12,50.13,per mille,Eurostat prc_hicp_inw,2025-08-20,Miscellaneous goods and services
+2016,WEIGHT_CP12,55.54,per mille,Eurostat prc_hicp_inw,2025-08-20,Miscellaneous goods and services
+2017,WEIGHT_CP12,53.57,per mille,Eurostat prc_hicp_inw,2025-08-20,Miscellaneous goods and services
+2018,WEIGHT_CP12,54.71,per mille,Eurostat prc_hicp_inw,2025-08-20,Miscellaneous goods and services
+2019,WEIGHT_CP12,57.23,per mille,Eurostat prc_hicp_inw,2025-08-20,Miscellaneous goods and services
+2020,WEIGHT_CP12,55.69,per mille,Eurostat prc_hicp_inw,2025-08-20,Miscellaneous goods and services
+2021,WEIGHT_CP12,62.45,per mille,Eurostat prc_hicp_inw,2025-08-20,Miscellaneous goods and services
+2022,WEIGHT_CP12,57.82,per mille,Eurostat prc_hicp_inw,2025-08-20,Miscellaneous goods and services
+2023,WEIGHT_CP12,60.01,per mille,Eurostat prc_hicp_inw,2025-08-20,Miscellaneous goods and services
+2024,WEIGHT_CP12,57.93,per mille,Eurostat prc_hicp_inw,2025-08-20,Miscellaneous goods and services
+2025,WEIGHT_CP12,58.98,per mille,Eurostat prc_hicp_inw,2025-08-20,Miscellaneous goods and services
