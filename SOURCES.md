@@ -55,7 +55,8 @@ The 2024 to 2025 growth (about 13 percent, my calculation) is consistent with NS
 
 Status:
 - Checked in the Eurostat Data Browser: the all-items series for Bulgaria, 2020-2025, and the dataset update date.
-- Not yet checked in the Data Browser: all other series.
+- Checked against the Eurostat API in a browser (2026-12-14): health (CP06), all years 2015-2025, and the 2015 and 2025 values of all other 17 series. All matched data/basket_data.csv.
+- Not yet checked: the years 2016-2024 of the other series, and none of it in the Data Browser table view.
 - Health (CP06) falls in 2025: 124.89 to 118.60 in prc_hicp_aind, and 104.45 to 100.00 (2025 = 100) in prc_hicp_ainr. The reason is not known.
 
 Approximations in the page (also written in the app):
