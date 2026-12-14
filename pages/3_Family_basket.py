@@ -26,17 +26,34 @@ PRICE_ITEMS = {
     "Other": "CP12",
 }
 
+HELP = {
+    "Rent": "Monthly rent you pay. Leave 0 if you own your home.",
+    "Electricity, heating and water": "Electricity, heating, gas and water bills. Do not include rent here.",
+    "Food and drinks": "Groceries and non-alcoholic drinks for the household.",
+    "Restaurants and cafes": "Eating out, cafes, canteens and hotels.",
+    "Transport": "Fuel, public transport, car costs, taxis and tickets.",
+    "Health": "Doctors, medicines, dental care and health products.",
+    "Clothing and shoes": "Clothes, shoes and their repair.",
+    "Phone and internet": "Mobile phone, landline and internet.",
+    "Leisure and culture": "Sport, cinema, books, hobbies, streaming, pets. Holidays go in the next field.",
+    "Holidays": "Package holidays: a trip with transport and accommodation sold together.",
+    "Education": "School, university, courses and tutoring.",
+    "Home goods and furniture": "Furniture, appliances, household items and routine home repairs.",
+    "Alcohol and tobacco": "Alcohol, cigarettes and tobacco.",
+    "Other": "Insurance, personal care, bank fees and other services.",
+}
+
 st.subheader("A. Spending with a price (goes into the index)")
 amounts = {}
 cols = st.columns(3)
 for i, item in enumerate(PRICE_ITEMS):
     with cols[i % 3]:
-        amounts[item] = st.number_input(item + " (EUR per month)", min_value=0.0, value=0.0, step=10.0)
+        amounts[item] = st.number_input(item + " (EUR per month)", min_value=0.0, value=0.0, step=10.0, help=HELP[item])
 
 st.subheader("B. Budget items (not prices, outside the index)")
-loan = st.number_input("Loan payment (EUR per month)", min_value=0.0, value=0.0, step=10.0)
-savings = st.number_input("Savings (EUR per month)", min_value=0.0, value=0.0, step=10.0)
-taxes = st.number_input("Taxes and social contributions (EUR per month)", min_value=0.0, value=0.0, step=10.0)
+loan = st.number_input("Loan payment (EUR per month)", min_value=0.0, value=0.0, step=10.0, help="Monthly loan or mortgage payment. It is not part of the index, because loan payments are not prices in the consumer price index.")
+savings = st.number_input("Savings (EUR per month)", min_value=0.0, value=0.0, step=10.0, help="Money you put aside each month. It is not part of the index.")
+taxes = st.number_input("Taxes and social contributions (EUR per month)", min_value=0.0, value=0.0, step=10.0, help="Income tax and social contributions paid each month. They are not part of the index.")
 
 total_a = sum(amounts.values())
 st.metric("Spending with a price (A), per month", f"{total_a:,.0f} EUR")
