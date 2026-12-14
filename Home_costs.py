@@ -100,7 +100,7 @@ deal_items = {
     "Acquisition tax": acquisition_tax,
     "Broker fee": broker_fee,
     "Notary fee": notary,
-    "VAT on notary fee (unverified)": notary_vat,
+    "VAT on notary fee (if the notary is VAT-registered)": notary_vat,
     "Registration fee": registration_fee,
 }
 deal_help = {
@@ -108,7 +108,7 @@ deal_help = {
     "Acquisition tax": "A local tax paid to the municipality when ownership changes. It is calculated on the higher of the price and the tax assessment value.",
     "Broker fee": "The real-estate agent's commission. Market practice, not set by law; can be negotiated or zero.",
     "Notary fee": "Paid to the notary who certifies the sale. The amount is set by an official state tariff and grows with the property value.",
-    "VAT on notary fee (unverified)": "20% VAT added on top of the notary fee. Still to be verified in official sources.",
+    "VAT on notary fee (if the notary is VAT-registered)": "20% VAT added on top of the notary fee. A Sofia City Court ruling (No. 1430, 2022) confirms that VAT-registered notaries add 20% VAT on top of the tariff fee. Whether your notary is registered is not verified.",
     "Registration fee": "A state fee (0.1% of the value, minimum 10 BGN) for recording you as the new owner in the Property Register.",
 }
 deal_total = sum(deal_items.values())

@@ -16,7 +16,7 @@ Status as of 11 Dec 2026. All numbers in the app come from data and formulas, no
 - Waste fee in Sofia 2026: press reports say the old method stays; no ordinance found.
 
 ## Unverified (example values in the app)
-- 20 percent VAT on the notary fee: sources contradict each other.
+- 20 percent VAT on the notary fee: partly confirmed. Sofia City Court ruling No. 1430 of 14 June 2022 (ecase.justice.bg) says VAT-registered notaries charge VAT on top of the tariff fee. Not confirmed that every notary is VAT-registered.
 - Property tax rate in Sofia (1.75 or 1.875 per mille, blogs only).
 - Home insurance price, building maintenance fee, utilities (estimates).
 
