@@ -43,17 +43,32 @@ HELP = {
     "Other": "Insurance, personal care, bank fees and other services.",
 }
 
+import pandas as pd
+
+nsi = pd.read_csv("data/nsi_average_2025.csv").set_index("field")
+BUDGET_FIELDS = ["Loan payment", "Savings", "Taxes and social contributions"]
+
+
+def fill_average():
+    for name in list(PRICE_ITEMS) + BUDGET_FIELDS:
+        lev = nsi.loc[name.replace(",", ""), "lev_per_person_year"]
+        st.session_state["in_" + name] = float(round(lev / 1.95583 / 12 * people))
+
+
+st.sidebar.button("Fill with average values", on_click=fill_average)
+st.sidebar.caption("Average per person from NSI (2025), multiplied by the number of people. Several matches are unverified, see SOURCES.md. Housing costs are overstated for larger families.")
+
 st.subheader("A. Spending with a price (goes into the index)")
 amounts = {}
 cols = st.columns(3)
 for i, item in enumerate(PRICE_ITEMS):
     with cols[i % 3]:
-        amounts[item] = st.number_input(item + " (EUR per month)", min_value=0.0, value=0.0, step=10.0, help=HELP[item])
+        amounts[item] = st.number_input(item + " (EUR per month)", min_value=0.0, step=10.0, help=HELP[item], key="in_" + item)
 
 st.subheader("B. Budget items (not prices, outside the index)")
-loan = st.number_input("Loan payment (EUR per month)", min_value=0.0, value=0.0, step=10.0, help="Monthly loan or mortgage payment. It is not part of the index, because loan payments are not prices in the consumer price index.")
-savings = st.number_input("Savings (EUR per month)", min_value=0.0, value=0.0, step=10.0, help="Money you put aside each month. It is not part of the index.")
-taxes = st.number_input("Taxes and social contributions (EUR per month)", min_value=0.0, value=0.0, step=10.0, help="Income tax and social contributions paid each month. They are not part of the index.")
+loan = st.number_input("Loan payment (EUR per month)", min_value=0.0, step=10.0, key="in_Loan payment", help="Monthly loan or mortgage payment. It is not part of the index, because loan payments are not prices in the consumer price index.")
+savings = st.number_input("Savings (EUR per month)", min_value=0.0, step=10.0, key="in_Savings", help="Money you put aside each month. It is not part of the index.")
+taxes = st.number_input("Taxes and social contributions (EUR per month)", min_value=0.0, step=10.0, key="in_Taxes and social contributions", help="Income tax and social contributions paid each month. They are not part of the index.")
 
 total_a = sum(amounts.values())
 st.metric("Spending with a price (A), per month", f"{total_a:,.0f} EUR")

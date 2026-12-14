@@ -1,0 +1,18 @@
+field,nsi_group,lev_per_person_year,status,source
+Food and drinks,Food and non-alcoholic beverages,3713,direct match,NSI household budget 2025 Table 3
+Alcohol and tobacco,Alcohol and tobacco,520,direct match,NSI household budget 2025 Table 3
+Clothing and shoes,Clothing and footwear,401,direct match,NSI household budget 2025 Table 3
+Electricity heating and water,Housing water electricity fuels,1361,unverified mapping (may include rent),NSI household budget 2025 Table 3
+Home goods and furniture,Furnishings and household maintenance,589,direct match,NSI household budget 2025 Table 3
+Health,Health,707,direct match,NSI household budget 2025 Table 3
+Transport,Transport,877,direct match,NSI household budget 2025 Table 3
+Phone and internet,Communications,536,direct match,NSI household budget 2025 Table 3
+Leisure and culture,Recreation culture and education,820,unverified mapping (includes education),NSI household budget 2025 Table 3
+Other,Miscellaneous goods and services,654,unverified mapping,NSI household budget 2025 Table 3
+Rent,none,0,not separated by NSI,
+Restaurants and cafes,none,0,not separated by NSI,
+Holidays,none,0,not separated by NSI,
+Education,none,0,included in Leisure and culture,
+Loan payment,Debt repaid and loans given,235,official reference,NSI household budget 2025 Table 3
+Savings,Savings deposit,1266,official reference,NSI household budget 2025 Table 3
+Taxes and social contributions,Taxes 789 plus social contributions 1161,1950,direct match (sum of two groups),NSI household budget 2025 Table 3
