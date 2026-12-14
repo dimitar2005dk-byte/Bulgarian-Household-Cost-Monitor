@@ -55,8 +55,8 @@ The 2024 to 2025 growth (about 13 percent, my calculation) is consistent with NS
 
 Status:
 - Checked in the Eurostat Data Browser: the all-items series for Bulgaria, 2020-2025, and the dataset update date.
-- Checked against the Eurostat API in a browser (2026-12-14): health (CP06), all years 2015-2025, and the 2015 and 2025 values of all other 17 series. All matched data/basket_data.csv.
-- Not yet checked: the years 2016-2024 of the other series, and none of it in the Data Browser table view.
+- Checked against the Eurostat API in a browser (2026-12-14): all 18 series, all years 2015-2025. The 2015 and 2025 values were compared one by one, and for every series the sum over all 11 years equals the sum in data/basket_data.csv (control sums, 198 values). All matched.
+- Not checked: the Data Browser table view. The API is the same source, so this would only check the display.
 - Health (CP06) falls in 2025: 124.89 to 118.60 in prc_hicp_aind, and 104.45 to 100.00 (2025 = 100) in prc_hicp_ainr. The reason is not known.
 
 Approximations in the page (also written in the app):
@@ -69,7 +69,7 @@ Approximations in the page (also written in the app):
 - Source: NSI, "Household budgets" publication (Btdom2024), Table 7 "Total household expenditure by group and number of household members", 2024, average per household per year, in leva. https://old.nsi.bg/sites/default/files/files/publications/Btdom2024.pdf
 - The year is 2024, not 2025. A breakdown by household size for 2025 was not found.
 - Conversion to euro is done by the page with a formula: leva / 1.95583 (fixed rate) / 12 months. There is no scaling by the number of people: the page takes the column for the chosen size, 1 to 5 members.
-- Unverified: the table was read through a summarised copy and has not been checked against the original PDF. Internal check done: in each column the ten consumer groups add up to NSI's consumer total within 1 leva (rounding).
+- Checked (2026-12-14): the table was read twice from the text of the original PDF through a reading tool, with identical numbers in all rows, equal to data/nsi_by_size_2024.csv. It was not viewed on the PDF page itself, because the browser could not open the file. Internal checks: in each column the ten consumer groups add up to NSI's consumer total within 1 leva (rounding), and NSI's own per-person block equals the per-household total divided by the number of members.
 - Unverified mappings: "Electricity, heating and water" (NSI group may include rent), "Leisure and culture" (NSI includes education), "Other" (NSI miscellaneous goods and services).
 - Taxes and social contributions is the sum of two NSI groups (taxes plus social insurance contributions).
 - Rent, restaurants, holidays and education are 0, because NSI does not report them separately.
