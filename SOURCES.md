@@ -64,13 +64,14 @@ Approximations in the page (also written in the app):
 - Other uses CP12 (miscellaneous goods and services).
 - The family's spending shares are fixed for all years.
 
-## Page 3: average values button (data/nsi_average_2025.csv)
+## Page 3: average values button (data/nsi_by_size_2024.csv)
 
-- Source: National Statistical Institute (NSI), "Household income, expenditure and consumption, 2025, annual data", Table 3, average per person, in leva. Press release: https://www.nsi.bg/press-release/dohodi-razhodi-i-potreblenie-na-domakinstvata-8992
-- Conversion to euro is done by the page with a formula: leva / 1.95583 (fixed rate) / 12 months, times the number of people from the slider.
-- Confirmed: the total of 12,661 leva per person equals 6,473 euro in NSI's own euro row.
-- Unverified: the single group values were read from a summarised copy of the table and have not been re-checked against NSI's table.
+- Source: NSI, "Household budgets" publication (Btdom2024), Table 7 "Total household expenditure by group and number of household members", 2024, average per household per year, in leva. https://old.nsi.bg/sites/default/files/files/publications/Btdom2024.pdf
+- The year is 2024, not 2025. A breakdown by household size for 2025 was not found.
+- Conversion to euro is done by the page with a formula: leva / 1.95583 (fixed rate) / 12 months. There is no scaling by the number of people: the page takes the column for the chosen size, 1 to 5 members.
+- Unverified: the table was read through a summarised copy and has not been checked against the original PDF. Internal check done: in each column the ten consumer groups add up to NSI's consumer total within 1 leva (rounding).
 - Unverified mappings: "Electricity, heating and water" (NSI group may include rent), "Leisure and culture" (NSI includes education), "Other" (NSI miscellaneous goods and services).
-- Taxes and social contributions is the sum of two NSI groups: taxes 789 plus social contributions 1161 leva.
+- Taxes and social contributions is the sum of two NSI groups (taxes plus social insurance contributions).
 - Rent, restaurants, holidays and education are 0, because NSI does not report them separately.
-- Limits: this is the average per person for all households, not a breakdown by family size. Multiplying by the number of people overstates housing and utilities for larger families.
+- Limits: households of 3 or more members include children, and their number is not known here. Samples for 5 members are small, so values are not smooth between sizes. Savings and debt are not part of NSI's total expenditure.
+- Earlier version: data/nsi_average_2025.csv (average per person, 2025) stays in the repository for reference and is not used by the page. Confirmed there: the total of 12,661 leva per person equals 6,473 euro in NSI's own euro row.

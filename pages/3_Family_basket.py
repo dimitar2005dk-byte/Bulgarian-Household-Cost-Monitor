@@ -45,18 +45,18 @@ HELP = {
 
 import pandas as pd
 
-nsi = pd.read_csv("data/nsi_average_2025.csv").set_index("field")
+nsi = pd.read_csv("data/nsi_by_size_2024.csv").set_index("field")
 BUDGET_FIELDS = ["Loan payment", "Savings", "Taxes and social contributions"]
 
 
 def fill_average():
     for name in list(PRICE_ITEMS) + BUDGET_FIELDS:
-        lev = nsi.loc[name.replace(",", ""), "lev_per_person_year"]
-        st.session_state["in_" + name] = float(round(lev / 1.95583 / 12 * people))
+        lev = nsi.loc[name.replace(",", ""), "lev_" + str(people)]
+        st.session_state["in_" + name] = float(round(lev / 1.95583 / 12))
 
 
 st.sidebar.button("Fill with average values", on_click=fill_average)
-st.sidebar.caption("Average per person from NSI (2025), multiplied by the number of people. Several matches are unverified, see SOURCES.md. Housing costs are overstated for larger families.")
+st.sidebar.caption("Average household budget for this family size, from NSI (2024). Several matches are unverified, see SOURCES.md. Households of 3 or more include children.")
 
 st.subheader("A. Spending with a price (goes into the index)")
 amounts = {}
@@ -135,6 +135,6 @@ with st.expander("How this index is calculated, and its limits"):
         "The official index changes its weights every year, so the comparison is fair but not identical in method.\n"
         "- *Electricity, heating and water* uses the wider housing group (CP04), which also includes rent. This is an approximation.\n"
         "- *Other* uses miscellaneous goods and services (CP12). This is an assumption.\n"
-        "- Data is read from the Eurostat API (2015-2025). Health (all years) and the 2015 and 2025 values of all other series were checked against the Eurostat API on 2026-12-14; the years 2016-2024 of the other series are **unverified**.\n- The average values button uses NSI 2025 figures per person (see SOURCES.md). Several matches are **unverified**, and housing is overstated for larger families.\n"
+        "- Data is read from the Eurostat API (2015-2025). Health (all years) and the 2015 and 2025 values of all other series were checked against the Eurostat API on 2026-12-14; the years 2016-2024 of the other series are **unverified**.\n- The average values button uses NSI 2024 figures for households of the chosen size (see SOURCES.md). Several matches are **unverified**, and the figures are for 2024, not 2025.\n"
         "- The health series falls in 2025 in Eurostat's data. The reason is not known."
     )
