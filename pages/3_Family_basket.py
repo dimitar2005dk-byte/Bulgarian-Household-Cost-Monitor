@@ -135,6 +135,6 @@ with st.expander("How this index is calculated, and its limits"):
         "The official index changes its weights every year, so the comparison is fair but not identical in method.\n"
         "- *Electricity, heating and water* uses the wider housing group (CP04), which also includes rent. This is an approximation.\n"
         "- *Other* uses miscellaneous goods and services (CP12). This is an assumption.\n"
-        "- Data is read from the Eurostat API (2015-2025). Only the all-items series was checked against the Eurostat Data Browser so far; the others are **unverified**.\n"
+        "- Data is read from the Eurostat API (2015-2025). Health (all years) and the 2015 and 2025 values of all other series were checked against the Eurostat API on 2026-12-14; the years 2016-2024 of the other series are **unverified**.\n- The average values button uses NSI 2025 figures per person (see SOURCES.md). Several matches are **unverified**, and housing is overstated for larger families.\n"
         "- The health series falls in 2025 in Eurostat's data. The reason is not known."
     )
