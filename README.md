@@ -6,6 +6,8 @@ Work in progress. Pages 1, 2 and 3 are working.
 
 ## Page 1: How much will I pay for a home?
 
+![Page 1: Home costs](screenshots/page1-home-costs.png)
+
 You enter the property price, tax assessment, loan, and your net income. The app shows three numbers:
 
 - On the day of the deal (taxes, notary, registration, broker, down payment)
@@ -16,9 +18,15 @@ It also shows what share of your net income the monthly costs take, with charts 
 
 ## Page 2: Do wages keep up with home prices?
 
+![Page 2: Wages and prices](screenshots/page2-wages-and-prices.png)
+
 Three charts for Bulgaria, 2015-2025, from Eurostat: home prices against net wages (2015 = 100), net annual wage in euro, and general inflation against the inflation of housing costs. The wage series changes method in 2024, so the wage index stops at 2023 and the break is marked on the chart.
 
 ## Page 3: Is my family's inflation different from the official one?
+
+![Page 3: Family basket, inputs](screenshots/page3-family-basket-inputs.png)
+
+![Page 3: Family basket, chart](screenshots/page3-family-basket-chart.png)
 
 You enter your family's monthly spending by category. The app builds a personal price index (2015 = 100) from the official Eurostat price index of each category and compares it with the official overall inflation. Spending on a loan, savings and taxes is shown separately and is not part of the index. A button fills in average values from NSI household budgets (2024), by household size or by number of children under 18; for other family types you adjust the values by hand.
 
