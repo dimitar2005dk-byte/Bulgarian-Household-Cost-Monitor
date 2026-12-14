@@ -2,6 +2,8 @@
 
 A Streamlit app that shows what a home really costs a Bulgarian household: not only the price, but taxes, fees, the loan and the running costs, as a share of net income.
 
+Live app: https://bulgarian-household-cost-monitor.streamlit.app
+
 Work in progress. Pages 1, 2 and 3 are working.
 
 ## Page 1: How much will I pay for a home?
