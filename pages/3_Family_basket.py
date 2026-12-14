@@ -1,9 +1,10 @@
 import streamlit as st
 
-st.set_page_config(page_title="Family price index", layout="wide")
+st.set_page_config(page_title="Family basket", page_icon="🧺", layout="wide")
 
-st.title("Is my family's inflation different from the official one?")
-st.caption("Enter your family's monthly spending in euro. Leave a field at 0 if it does not apply.")
+st.title("🧺 Is my family's inflation different from the official one?")
+st.write("Your family may not spend like the average household, so its prices can rise differently. Enter what your family spends each month and compare your personal price index with official inflation.")
+st.caption("Amounts in euro per month. Leave a field at 0 if it does not apply. Data: Eurostat prices and NSI household budgets.")
 
 people = 2
 if st.session_state.get("fill_mode") != "By number of children under 18":
@@ -123,18 +124,20 @@ if total_a > 0:
     fig.add_trace(go.Scatter(
         x=result.index, y=result["My family"],
         name="My family", mode="lines+markers",
+        line=dict(color="#257de0", width=3), marker=dict(color="#257de0"),
     ))
     fig.add_trace(go.Scatter(
         x=result.index, y=result["Official (all items)"],
         name="Official (all items)", mode="lines+markers",
-        line=dict(dash="dash"),
+        line=dict(dash="dash", color="#f47230", width=2), marker=dict(color="#f47230"),
     ))
     fig.update_layout(
         yaxis_title="Index (2015 = 100)",
         xaxis_title="Year",
         hovermode="x unified",
+        legend=dict(orientation="h", y=1.1, x=0),
     )
-    st.plotly_chart(fig)
+    st.plotly_chart(fig, config={"displayModeBar": False})
     st.caption(
         "Source: Eurostat HICP, annual average index, Bulgaria. "
         "Your family's index uses your current spending shares for all years."

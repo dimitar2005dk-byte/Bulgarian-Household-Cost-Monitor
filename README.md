@@ -29,7 +29,7 @@ All numbers come from data and formulas, not from AI. Every rate has a status (c
 ## Run locally
 
     pip install -r requirements.txt
-    python3 -m streamlit run housing_app.py
+    python3 -m streamlit run Home_costs.py
 
 ## Roadmap
 

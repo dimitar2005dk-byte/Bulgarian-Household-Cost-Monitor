@@ -2,7 +2,7 @@ import textwrap
 import streamlit as st
 import plotly.graph_objects as go
 
-st.set_page_config(page_title="Bulgarian Household Cost Monitor", page_icon="🏠", layout="wide")
+st.set_page_config(page_title="Home costs", page_icon="🏠", layout="wide")
 
 # ---------- formulas ----------
 def monthly_payment(loan, years, annual_rate):
@@ -38,7 +38,8 @@ def wrap(text, width=48):
 
 # ---------- header ----------
 st.title("🏠 How much will I pay for a home?")
-st.caption("Bulgarian Household Cost Monitor · Page 1 · Hover over the (?) icons and over the charts for plain-language explanations.")
+st.write("Buying a home costs more than its price. Enter the property, the loan and your income to see what you pay on the day of the deal, every month and every year.")
+st.caption("Hover over the (?) icons and over the charts for plain-language explanations. Values marked as example can be changed in the sidebar.")
 
 # ---------- inputs (sidebar) ----------
 with st.sidebar:
@@ -146,7 +147,7 @@ if down_payment > price:
     st.warning("The down payment is larger than the price, so no loan is needed.")
 
 # ---------- charts ----------
-colors = ["#4C78A8", "#F58518", "#54A24B", "#B279A2", "#E45756", "#72B7B2"]
+colors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17"]
 tab1, tab2, tab3 = st.tabs(["📅 Day of the deal", "🗓️ Every month", "📉 Loan balance"])
 
 with tab1:
@@ -154,25 +155,25 @@ with tab1:
     names = list(chart_items.keys())
     fig = go.Figure(go.Bar(
         x=list(chart_items.values()), y=names, orientation="h",
-        marker_color=colors[:len(names)],
+        marker_color=colors[0],
         customdata=[wrap(deal_help[n]) for n in names],
         hovertemplate="<b>%{y}</b><br>%{x:,.2f} €<br><br>%{customdata}<extra></extra>",
     ))
     fig.update_layout(height=380, margin=dict(l=0, r=0, t=10, b=0),
                       yaxis=dict(autorange="reversed"), xaxis_title="€")
-    st.plotly_chart(fig)
+    st.plotly_chart(fig, config={"displayModeBar": False})
     st.caption("The down payment is left out of this chart because it is your own money, not a cost, and it would hide the small fees. Hover over a bar to see what the item means. Bank fees, mortgage registration and pre-deal documents are not included yet.")
 
 with tab2:
     names = list(monthly_items.keys())
     fig = go.Figure(go.Pie(
         labels=names, values=list(monthly_items.values()), hole=0.5,
-        marker=dict(colors=colors[:len(names)]),
+        marker=dict(colors=colors[:len(names)], line=dict(color="#ffffff", width=2)),
         customdata=[wrap(monthly_help[n]) for n in names],
         hovertemplate="<b>%{label}</b><br>%{value:,.2f} € per month (%{percent})<br><br>%{customdata}<extra></extra>",
     ))
     fig.update_layout(height=380, margin=dict(l=0, r=0, t=10, b=0))
-    st.plotly_chart(fig)
+    st.plotly_chart(fig, config={"displayModeBar": False})
     st.caption("Hover over a slice to see what it covers. Utilities and building fee are example values.")
 
 with tab3:
@@ -188,7 +189,7 @@ with tab3:
     ))
     fig.update_layout(height=380, margin=dict(l=0, r=0, t=10, b=0),
                       xaxis_title="Years", yaxis_title="Still owed (€)")
-    st.plotly_chart(fig)
+    st.plotly_chart(fig, config={"displayModeBar": False})
     total_paid = payment * months
     st.write(f"Over {years} years you repay **{total_paid:,.0f} €** in total, of which **{max(total_paid - loan, 0):,.0f} €** is interest (the price of borrowing).")
     st.caption("This assumes the interest rate stays the same for the whole term. Most new Bulgarian housing loans have a variable rate, so the real payment can change.")

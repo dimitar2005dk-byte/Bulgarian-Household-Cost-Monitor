@@ -4,13 +4,11 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-st.set_page_config(page_title="Income and prices", layout="wide")
+st.set_page_config(page_title="Wages and prices", page_icon="📈", layout="wide")
 
 st.title("📈 Do wages keep up with home prices?")
-st.caption(
-    "Bulgarian Household Cost Monitor · Page 2 · Data: Eurostat. "
-    "Hover over the charts for plain-language explanations."
-)
+st.write("Do Bulgarian wages grow as fast as home prices? Three charts compare wages, home prices and housing costs from 2015 to 2025.")
+st.caption("Data: Eurostat. Hover over a chart for a plain-language explanation.")
 
 csv_path = Path(__file__).parent.parent / "wages_prices.csv"
 data = pd.read_csv(csv_path)
@@ -40,9 +38,11 @@ fig.add_trace(go.Scatter(
         "That is %{customdata:.0f}% above 2015.<extra></extra>"
     ),
 ))
-fig.update_layout(yaxis_title="Index (2015 = 100)", xaxis_title="Year")
+fig.update_traces(selector=dict(name="Home prices"), line=dict(color="#257de0", width=3), marker=dict(color="#257de0"))
+fig.update_traces(selector=dict(name="Net earnings"), line=dict(color="#f47230", width=3), marker=dict(color="#f47230"))
+fig.update_layout(yaxis_title="Index (2015 = 100)", xaxis_title="Year", legend=dict(orientation="h", y=1.1, x=0))
 
-st.plotly_chart(fig)
+st.plotly_chart(fig, config={"displayModeBar": False})
 st.caption(
     "Earnings stop at 2023 on this chart. From 2024 Eurostat uses a new method, "
     "so later values cannot be compared with earlier years."
@@ -60,12 +60,13 @@ fig2.add_trace(go.Scatter(
     ),
 ))
 fig2.add_vline(
-    x=2023.5, line_dash="dash",
+    x=2023.5, line_dash="dash", line_color="#8a94a6",
     annotation_text="Eurostat changed its method", annotation_position="top left",
 )
+fig2.update_traces(line=dict(color="#f47230", width=3), marker=dict(color="#f47230"))
 fig2.update_layout(yaxis_title="EUR per year", xaxis_title="Year")
 
-st.plotly_chart(fig2)
+st.plotly_chart(fig2, config={"displayModeBar": False})
 st.caption(
     "Single person without children, earning the average wage. "
     "The dashed line marks the break in the series (Eurostat flag b)."
@@ -93,9 +94,11 @@ fig3.add_trace(go.Bar(
         "Prices overall rose %{customdata:.1f}%.<extra></extra>"
     ),
 ))
-fig3.update_layout(barmode="group", yaxis_title="Annual change (%)", xaxis_title="Year")
+fig3.update_traces(selector=dict(name="All prices"), marker_color="#257de0")
+fig3.update_traces(selector=dict(name="Housing, water, electricity, gas"), marker_color="#f47230")
+fig3.update_layout(barmode="group", bargap=0.25, legend=dict(orientation="h", y=1.1, x=0), yaxis_title="Annual change (%)", xaxis_title="Year")
 
-st.plotly_chart(fig3)
+st.plotly_chart(fig3, config={"displayModeBar": False})
 st.caption(
     "Source: Eurostat HICP, annual average rate of change. The housing group covers "
     "rent, utilities and fuels. It does not include the price of buying a home."
