@@ -44,6 +44,7 @@ st.caption("Hover over the (?) icons and over the charts for plain-language expl
 # ---------- inputs (sidebar) ----------
 with st.sidebar:
     st.header("Your numbers")
+    st.caption("Change any value and all results update instantly.")
 
     st.subheader("🏷️ The property")
     price = st.number_input("Property price (€)", value=125000, step=1000, min_value=0,
@@ -65,7 +66,8 @@ with st.sidebar:
     tax_rate = st.number_input("Acquisition tax (%), Sofia", value=3.0, step=0.1, min_value=0.0,
         help="A local tax you pay to the municipality when you buy. In Sofia it is 3% (confirmed in Sofia Municipal Council documents). Other cities differ.")
 
-    st.subheader("💶 Running costs (example values)")
+    st.subheader("💶 Running costs")
+    st.caption("Example values. Replace them with your own.")
     utilities = st.number_input("Utilities (€/month)", value=150, step=10, min_value=0,
         help="Electricity, water, heating, internet. Example value, not real data yet.")
     building_fee = st.number_input("Building maintenance fee (€/month)", value=20, step=5, min_value=0,
@@ -77,7 +79,7 @@ with st.sidebar:
     insurance = st.number_input("Home insurance (€/year)", value=80, step=10, min_value=0,
         help="Yearly insurance of the property against damage. Example value.")
 
-    st.subheader("👨‍👩‍👧 Household")
+    st.subheader("👨‍👩‍👧 Your income")
     net_salary = st.number_input("Net monthly income (€)", value=1500, step=50, min_value=1,
         help="Money you actually receive each month after taxes (for a family, add all incomes together). Example value.")
 
